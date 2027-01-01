@@ -1,0 +1,6 @@
+
+
+Légende : elle ne montre que ce qui est à deux cases du héros. Elle listerait tous les personnages du lieu, et ceux attendus en grisé (« pas encore là »).
+Cercle : un anneau doré autour de chaque personnage déjà abordé, repris dans la légende.
+
+Carte : Échap afficherait tous les lieux, votre position et l’objectif. Espace tracerait en rose le chemin, jusqu’à la prochaine sortie si l’objectif est ailleurs.

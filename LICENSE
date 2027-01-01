@@ -1,0 +1,18 @@
+Licence MIT (limitée aux modifications)
+
+Copyright (c) 2026 les auteurs des modifications
+
+PORTÉE : cette licence couvre uniquement les modifications ajoutées à partir
+du jeu « The Royal Wedding » : traduction française, correctifs, tests et
+documentation. Elle ne couvre ni le jeu d'origine (code, cartes, histoire),
+créé par Ondřej Žára, ni la bibliothèque rot.js. Voir NOTICE.md.
+
+L'autorisation est accordée, gratuitement, à toute personne obtenant une copie
+de ces modifications et des fichiers de documentation associés, de les utiliser
+sans restriction, notamment de les copier, modifier, fusionner, publier,
+distribuer, sous-licencier et vendre, à condition que la notice de copyright
+et la présente autorisation figurent dans toute copie ou partie substantielle.
+
+LES MODIFICATIONS SONT FOURNIES « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE,
+EXPRESSE OU IMPLICITE. EN AUCUN CAS LES AUTEURS NE SAURAIENT ÊTRE TENUS
+RESPONSABLES DE TOUTE RÉCLAMATION OU DE TOUT DOMMAGE LIÉ À LEUR UTILISATION.

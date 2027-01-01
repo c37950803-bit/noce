@@ -1,0 +1,44 @@
+/* point d’entrée : l’ordre des imports compte */
+import { Game } from './game.js';
+import { ROT } from './rot.js';
+import './compat.js';
+import './promise.js';
+import './levelmanager.js';
+import './level.js';
+import './entity.js';
+import './repository.js';
+import './being.js';
+import './cell.js';
+import './item.js';
+import './base-healingpotion.js';
+import './base-food.js';
+import './base-door.js';
+import './base-weapon.js';
+import './base-armor.js';
+import './base-beings.js';
+import './base-cells.js';
+import './base-items.js';
+import './fr.js';
+import './display.js';
+import './ai.js';
+import './intro.js';
+import './story.js';
+import './status.js';
+import './stats.js';
+import './legend.js';
+import './player.js';
+import './noce-gate.js';
+import './noce-bride.js';
+import './noce-beings.js';
+import './noce-cells.js';
+import './noce-items.js';
+import './niveau-data.js';
+import './niveau-forest.js';
+import './niveau-castle.js';
+import './niveau-chapel.js';
+import './niveau-dungeon.js';
+import './extras.js';
+import './carte.js';
+
+/* exposés pour les tests et la console */
+Object.assign(window, { Game, ROT });
